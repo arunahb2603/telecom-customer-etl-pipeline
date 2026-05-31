@@ -77,13 +77,6 @@ telecom-customer-etl-pipeline/
 - Docker deployment
 - Git version controls
 
-## Future Improvements
-- Refined data quality validation
-- Incremental loading
-- Spark migration
-- Data Skew handling
-- AWS Glue integration
-- AWS Lambda integration
 
 ## Screenshots
 
@@ -127,6 +120,13 @@ telecom-customer-etl-pipeline/
 <img width="1907" height="963" alt="airflow" src="https://github.com/user-attachments/assets/50b317ed-94b6-4a46-a823-10b61aa65b1c" />
 (Note: The latest run was failed due to system log off)
 
+## Future Improvements
+- Refined data quality validation
+- Incremental loading
+- Spark migration
+- Data Skew handling
+- AWS Glue integration
+- AWS Lambda integration
 
 
 
