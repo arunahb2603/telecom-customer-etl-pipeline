@@ -23,10 +23,28 @@ A beginner ETL pipeline project built using Python and Pandas.
 telecom-customer-etl-pipeline/
 │
 ├── data/
+│   └── telecom_churn.csv
+│
 ├── output/
+│   └── telecom_churn_cleaned.csv
+│
+├── logs/
+│   └── etl_pipeline.log
+│
 ├── scripts/
-│   └── etl_pipeline.py
+│   ├── etl_pipeline.py
+│   ├── config.py
+│   └── aws_config.py
+│
+├── airflow/
+│   ├── dags/
+│   │   └── telecom_etl_dag.py
+│   ├── logs/
+│   └── docker-compose.yaml
+│
+├── .env
 ├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
