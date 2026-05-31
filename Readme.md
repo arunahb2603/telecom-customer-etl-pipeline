@@ -82,3 +82,5 @@ telecom-customer-etl-pipeline/
 - Data Skew handling
 - AWS Glue integration
 - AWS Lambda integration
+
+## Screenshots
