@@ -19,6 +19,7 @@ A beginner ETL pipeline project built using Python and Pandas.
 
 ## Project Structure
 
+```text
 telecom-customer-etl-pipeline/
 │
 ├── data/
@@ -27,6 +28,7 @@ telecom-customer-etl-pipeline/
 │   └── etl_pipeline.py
 ├── .gitignore
 └── README.md
+```
 
 ## Future Improvements
 - AWS S3 integration
