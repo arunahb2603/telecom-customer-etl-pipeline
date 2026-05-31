@@ -30,7 +30,9 @@ The pipeline extracts CSV file from local env, cleans, transforms and loads proc
 - GitHub
 
 ## Architecture
-(to be updated)
+
+<img width="1536" height="1024" alt="ChatGPT Image May 31, 2026, 10_54_44 PM" src="https://github.com/user-attachments/assets/60398ee8-9bff-4642-8da4-c9e507fae878" />
+
 
 ## Project Structure
 
