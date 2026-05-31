@@ -84,3 +84,47 @@ telecom-customer-etl-pipeline/
 - AWS Lambda integration
 
 ## Screenshots
+
+### Program folders:
+
+<img width="738" height="446" alt="vs1" src="https://github.com/user-attachments/assets/bca8d1d3-39f0-4aab-944a-75336ba1195c" />
+
+
+### PostgreSQL database:
+
+<img width="661" height="282" alt="pg 1" src="https://github.com/user-attachments/assets/18f2058c-0f37-4961-ae75-1c0d38fe009e" />
+
+
+### PostgreSQL table:
+
+<img width="783" height="479" alt="pg 2" src="https://github.com/user-attachments/assets/2f34af0c-bd9b-48ee-8da0-5e1a20beef61" />
+
+
+### AWS IAM:
+
+<img width="959" height="394" alt="aws_iam" src="https://github.com/user-attachments/assets/d594f5c4-89ab-4184-b3e9-c101e1be3fc1" />
+
+
+### AWS Bucket:
+
+<img width="959" height="209" alt="aws1" src="https://github.com/user-attachments/assets/e655b199-eaf0-4cb8-b4fd-f89599ba5b95" />
+
+
+### AWS file upload:
+
+<img width="955" height="294" alt="aws2" src="https://github.com/user-attachments/assets/f5442a10-9d4f-4b9d-a23a-e495e1c60ffe" />
+
+
+### Docker initialisation:
+
+<img width="941" height="319" alt="docker1" src="https://github.com/user-attachments/assets/99e0a74e-5b8f-489f-a418-2da3d98631a5" />
+
+
+### ETL orchestration in Airflow:
+
+<img width="1907" height="963" alt="airflow" src="https://github.com/user-attachments/assets/50b317ed-94b6-4a46-a823-10b61aa65b1c" />
+(Note: The latest run was failed due to system log off)
+
+
+
+
