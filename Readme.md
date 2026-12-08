@@ -4,6 +4,11 @@
 An ETL pipeline project built using Python and Pandas, PostgreSQL, AWS, DOCKER, Apache AIRFLOW.
 The pipeline extracts CSV file from local env, cleans, transforms and loads processed data into PostgreSQL and AWS S3. It also orchestrates execution in Apache Airflow in Docker.
 
+## Business problem
+- Telecom companies need reliable customer data to analyse customer behaviour, data usage, churn patterns, etc.
+- Raw customer data may have missing values, duplicated records, records mismatch, inconsistent/incomplete records that can impact analytical reports and metrics accuracy.
+- Since manual data cleaning with multiple transformations are time-consuming and unreliable, we need to have a structured and automated ETL pipeline that can clean, transform, enrich data quality and load customer data into a centralised database.
+- At the end, the pipeline enables downstream analytics, clean data flow and data-drives business decisions.
 
 ## Features
 - Extracts telecom customer data from CSV
